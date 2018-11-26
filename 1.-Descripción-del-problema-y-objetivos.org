@@ -1,0 +1,21 @@
+*** *Descripción del problema:*
+
+Consiste en una aplicación mobile que tiene por fin motivar el Carpooling entre sus estudiantes y disminuir la cantidad
+de vehículos en el recinto.
+Esta aplicación debe permitir que los estudiantes que cuentan con un vehículo para trasladarse a la sede
+central indiquen si cuentan con espacios disponibles y que los alumnos que requieren transporte registren su
+requerimiento. Con base en esta información, el sistema seleccionar dos opciones: 1) la aplicación determina
+cuales estudiantes estarán en la ruta para que el estudiante-conductor los pueda recoger o 2) el conductor
+selecciona los pasajeros que trasladará con base en la información que tiene registrada. El sistema calcula la
+mejor ruta para pasar por los estudiantes y llegar al recinto académico.
+
+*** *Objetivo General:*
+
+•	Diseñar e implementar un aplicación que utiliza estructuras de datos generales.
+
+*** *Objetivos Específicos:*
+
+•       Implementar la solución a un problema utilizando el paradigma orientado a objetos.
+•       Implementar estructuras de datos generales (grafos).
+•       Desarrollar una solución utilizando una arquitectura cliente (App Mobile) - servidor (REST API).
+•       Aplicar patrones de diseño en la solución de un problema.
